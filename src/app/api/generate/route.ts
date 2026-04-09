@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { researcherAgent, writerAgent, editorAgent, imageArchitectAgent } from "@/lib/agents";
+import { researcherAgent, writerAgent, editorAgent } from "@/lib/agents";
 
 export async function POST(request: Request) {
   try {
